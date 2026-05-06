@@ -66,7 +66,7 @@ export const BentoGridItem = ({
   };
 
   const handleCopy = () => {
-    const text = "hsu@jsmastery.pro";
+    const text = "creativeaglemedia@gmail.com";
     navigator.clipboard.writeText(text);
     setCopied(true);
   };
